@@ -1,0 +1,7 @@
+{
+    "offlinedebugmask" : 0,
+    "Soc" : "QCOM",
+    "SupportBinaryLog": false,
+    "NightBokehConcurrencyProcess" : false,
+    "OpenLIFO" : 1
+}
