@@ -13,18 +13,18 @@ satFallbackW2UW=0:0:9999:9999|0:0:9999:9999
 satFallbackDelta=-20:100:0:0:0|-20:0:0:0:0
 enablePostZoomFOV=1
 isPhyicalMultiCameraSupported=TRUE
-multiCameraEnable=TRUE
+multiCameraEnable=FALSE
 enableMFLOEMCustomization=TRUE
 maxDigitalZoom=20.0
 #720P@30 0x01 1080P@30 0x02 1080P@60 0x04 4K@30 0x08 4K@24 0x80
 videoSATSupportedRange=0x8B8B
 enablePreviewFusion=TRUE
-enableEarlyPipelineActivate=TRUE
+enableEarlyPipelineActivate=FALSE
 isSatFollowFingersOpt=TRUE
 enableSatZoomingButton=TRUE
 
 # SAT zoom animation params
-isSwitchAnimationSupported=TRUE
+isSwitchAnimationSupported=FALSE
 minDigitalZoomVideo=0.6
 maxDigitalZoomVideo=10.0
 satZoomButton=0.6:1:2:3.2:5:10:30|0.6:1:2:3.2:5:10:15
@@ -341,7 +341,7 @@ quickviewmask=0x2F03
 #flush time
 nodeResponseTime=200
 sessionResponseTimePadding=500
-sessionMaxFlushWaitTime=1000
+sessionMaxFlushWaitTime=5000
 
 # dynamic vc
 enableDynamicModeSwitchVCUpdate=FALSE
